@@ -1,0 +1,21 @@
+{
+  "ports": [
+    {
+      "name": "Starlink",
+      "port": "enp1s0",
+      "mode": "dhcp"
+    },
+    {
+      "name": "Relay",
+      "port": "enp2s0",
+      "mode": "static",
+      "address": "192.168.50.10/24"
+    },
+    {
+      "name": "Cameras",
+      "port": "enp3s0",
+      "mode": "static",
+      "address": "192.168.76.10/24"
+    }
+  ]
+}
