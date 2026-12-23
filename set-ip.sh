@@ -21,13 +21,13 @@ Usage: bash set-port-ip.sh [--profile FILE [--dry-run]]
 Profile format:
   {
     "ports": [
-      { "name": "Starlink", "port": "enp1s0", "mode": "dhcp" },
-      { "name": "Cameras",  "port": "enp3s0", "mode": "static",
-        "address": "192.168.76.10/24" }
+      { "name": "Name", "port": "port", "mode": "mode" },
+      { "name": "Name",  "port": "port", "mode": "mode",
+        "address": "x.x.x.x/x" }
     ]
   }
 
-  port      Port name (enp1s0) or MAC address. Required.
+  port      Port name or MAC address. Required.
   mode      "dhcp" or "static". Required.
   address   IP with optional prefix (default /24). Required for static.
   gateway   Optional, static only. Leave out for no gateway.
